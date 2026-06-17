@@ -1,0 +1,13 @@
+{
+    "BG_DARK": "#1A212D",
+    "BG_CARD": "#242E3E",
+    "BG_CARD_L": "#2D3A4F",
+    "ACCENT": "#D4AF37",
+    "ACCENT_DIM": "#997D26",
+    "TEXT": "#E8EEF2",
+    "TEXT_DIM": "#8A9BB3",
+    "SUCCESS": "#4CAF50",
+    "DANGER": "#E65C5C",
+    "CHART_LINE": "#20D9A4",
+    "CHART_BG": "#1E2635"
+}

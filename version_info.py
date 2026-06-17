@@ -1,0 +1,35 @@
+# Version-Info for the PixelBot EXE (embedded by PyInstaller).
+# Right-click -> Properties shows these infos.
+
+VSVersionInfo(
+    ffi=FixedFileInfo(
+        filevers=(1, 0, 0, 0),
+        prodvers=(1, 0, 0, 0),
+        mask=0x3f,
+        flags=0x0,
+        OS=0x40004,
+        fileType=0x1,
+        subtype=0x0,
+        date=(0, 0)
+    ),
+    kids=[
+        StringFileInfo(
+            [
+                StringTable(
+                    '040904B0',
+                    [
+                        StringStruct('CompanyName', 'PixelBot'),
+                        StringStruct('FileDescription', 'PixelBot Dashboard - Automation'),
+                        StringStruct('FileVersion', '1.0.0.0'),
+                        StringStruct('InternalName', 'PixelBot'),
+                        StringStruct('OriginalFilename', 'PixelBot.exe'),
+                        StringStruct('ProductName', 'PixelBot Dashboard'),
+                        StringStruct('ProductVersion', '1.0.0.0'),
+                        StringStruct('LegalCopyright', '(c) 2026 PixelBot'),
+                    ]
+                )
+            ]
+        ),
+        VarFileInfo([VarStruct('Translation', [1033, 1200])])
+    ]
+)

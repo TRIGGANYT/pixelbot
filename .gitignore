@@ -1,0 +1,23 @@
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyInstaller build directories
+build/
+dist/
+
+# Debug files
+debug_ocr_bereich.png
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editor files
+.vscode/
+.idea/
+*.suo
+*.user
